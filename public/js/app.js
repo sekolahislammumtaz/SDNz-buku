@@ -9,8 +9,6 @@ const booksSection = document.getElementById('books-section');
 const booksListContainer = document.getElementById('books-list');
 const bottomBar = document.getElementById('bottom-bar');
 const priceTotalEl = document.getElementById('price-total');
-const successModal = document.getElementById('success-modal');
-const whatsappBtn = document.getElementById('whatsapp-btn');
 const toastContainer = document.getElementById('toast-container');
 const suggestionsBox = document.getElementById('autocomplete-suggestions');
 
@@ -277,22 +275,14 @@ async function handleFormSubmit(event) {
     
     const waUrl = `https://wa.me/628997711234?text=${encodeURIComponent(waText)}`;
     
-    // Configure modal buttons and redirect action
-    whatsappBtn.href = waUrl;
-    
     // Clear form state
     document.getElementById('booking-form').reset();
     booksSection.style.display = 'none';
     selectedBookIds.clear();
     calculateTotal();
     
-    // Display popup modal
-    successModal.classList.add('show');
-    
-    // Trigger auto click redirect or help user
-    whatsappBtn.onclick = () => {
-      successModal.classList.remove('show');
-    };
+    // Redirect to WhatsApp immediately
+    window.location.href = waUrl;
 
   } catch (error) {
     console.error(error);
