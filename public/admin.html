@@ -98,12 +98,12 @@
                 <label for="recap-class-select" style="font-size: 0.8rem; font-weight: 700; color: var(--primary-navy); white-space: nowrap;">Rekap Kelas:</label>
                 <select id="recap-class-select" class="form-control" style="padding: 4px 8px; font-size: 0.8rem; border: 1px solid #CBD5E1; min-width: 120px; height: 32px; width: auto; background-position: right 8px center;">
                   <option value="all">Semua Kelas</option>
-                  <option value="7">Kelas 7</option>
-                  <option value="8">Kelas 8</option>
-                  <option value="9">Kelas 9</option>
-                  <option value="10">Kelas 10</option>
-                  <option value="11">Kelas 11</option>
-                  <option value="12">Kelas 12</option>
+                  <option value="1">Kelas 1</option>
+                  <option value="2">Kelas 2</option>
+                  <option value="3">Kelas 3</option>
+                  <option value="4">Kelas 4</option>
+                  <option value="5">Kelas 5</option>
+                  <option value="6">Kelas 6</option>
                 </select>
                 <button onclick="exportRecapToExcel()" class="btn-action-accent" style="padding: 6px 12px; font-size: 0.8rem; height: 32px; border-radius: 4px;">
                   <i class="fa-solid fa-file-excel"></i> Ekspor Rekap
@@ -166,15 +166,15 @@
               </div>
               <div class="form-grid-3" style="grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 0;">
                 <div class="form-group">
-                  <label for="book-class">Kelas (7 - 12)</label>
+                  <label for="book-class">Kelas (1 - 6)</label>
                   <select id="book-class" class="form-control" required>
                     <option value="" disabled selected>Pilih...</option>
-                    <option value="7">Kelas 7</option>
-                    <option value="8">Kelas 8</option>
-                    <option value="9">Kelas 9</option>
-                    <option value="10">Kelas 10</option>
-                    <option value="11">Kelas 11</option>
-                    <option value="12">Kelas 12</option>
+                    <option value="1">Kelas 1</option>
+                    <option value="2">Kelas 2</option>
+                    <option value="3">Kelas 3</option>
+                    <option value="4">Kelas 4</option>
+                    <option value="5">Kelas 5</option>
+                    <option value="6">Kelas 6</option>
                   </select>
                 </div>
                 <div class="form-group">
@@ -205,12 +205,12 @@
                   <label for="import-class">Default Kelas (jika tidak ada di Excel)</label>
                   <select id="import-class" class="form-control" required>
                     <option value="" disabled selected>Pilih kelas...</option>
-                    <option value="7">Kelas 7</option>
-                    <option value="8">Kelas 8</option>
-                    <option value="9">Kelas 9</option>
-                    <option value="10">Kelas 10</option>
-                    <option value="11">Kelas 11</option>
-                    <option value="12">Kelas 12</option>
+                    <option value="1">Kelas 1</option>
+                    <option value="2">Kelas 2</option>
+                    <option value="3">Kelas 3</option>
+                    <option value="4">Kelas 4</option>
+                    <option value="5">Kelas 5</option>
+                    <option value="6">Kelas 6</option>
                   </select>
                 </div>
                 <div class="form-group">
@@ -234,12 +234,12 @@
                   <label for="clear-class">Pilih Kelas</label>
                   <select id="clear-class" class="form-control">
                     <option value="" disabled selected>Pilih kelas...</option>
-                    <option value="7">Kelas 7</option>
-                    <option value="8">Kelas 8</option>
-                    <option value="9">Kelas 9</option>
-                    <option value="10">Kelas 10</option>
-                    <option value="11">Kelas 11</option>
-                    <option value="12">Kelas 12</option>
+                    <option value="1">Kelas 1</option>
+                    <option value="2">Kelas 2</option>
+                    <option value="3">Kelas 3</option>
+                    <option value="4">Kelas 4</option>
+                    <option value="5">Kelas 5</option>
+                    <option value="6">Kelas 6</option>
                   </select>
                 </div>
                 <button onclick="clearBooksByClass()" class="btn-danger" style="white-space: nowrap;">
@@ -265,12 +265,12 @@
               <input type="text" id="search-book" class="form-control" placeholder="Cari buku..." oninput="filterBooksTable()" style="max-width: 250px;">
               <select id="filter-class" class="form-control" onchange="filterBooksTable()" style="max-width: 160px; min-width: 120px;">
                 <option value="all">Semua Kelas</option>
-                <option value="7">Kelas 7</option>
-                <option value="8">Kelas 8</option>
-                <option value="9">Kelas 9</option>
-                <option value="10">Kelas 10</option>
-                <option value="11">Kelas 11</option>
-                <option value="12">Kelas 12</option>
+                <option value="1">Kelas 1</option>
+                <option value="2">Kelas 2</option>
+                <option value="3">Kelas 3</option>
+                <option value="4">Kelas 4</option>
+                <option value="5">Kelas 5</option>
+                <option value="6">Kelas 6</option>
               </select>
             </div>
           </div>
@@ -352,12 +352,12 @@
               <input type="text" id="search-student" class="form-control" placeholder="Cari siswa..." oninput="filterStudentsTable()" style="max-width: 250px;">
               <select id="filter-student-class" class="form-control" onchange="filterStudentsTable()" style="max-width: 160px; min-width: 120px;">
                 <option value="all">Semua Kelas</option>
-                <option value="7">Kelas 7</option>
-                <option value="8">Kelas 8</option>
-                <option value="9">Kelas 9</option>
-                <option value="10">Kelas 10</option>
-                <option value="11">Kelas 11</option>
-                <option value="12">Kelas 12</option>
+                <option value="1">Kelas 1</option>
+                <option value="2">Kelas 2</option>
+                <option value="3">Kelas 3</option>
+                <option value="4">Kelas 4</option>
+                <option value="5">Kelas 5</option>
+                <option value="6">Kelas 6</option>
               </select>
             </div>
           </div>
@@ -419,12 +419,12 @@
           <div class="form-group">
             <label for="edit-book-class">Kelas</label>
             <select id="edit-book-class" class="form-control" required>
-              <option value="7">Kelas 7</option>
-              <option value="8">Kelas 8</option>
-              <option value="9">Kelas 9</option>
-              <option value="10">Kelas 10</option>
-              <option value="11">Kelas 11</option>
-              <option value="12">Kelas 12</option>
+              <option value="1">Kelas 1</option>
+              <option value="2">Kelas 2</option>
+              <option value="3">Kelas 3</option>
+              <option value="4">Kelas 4</option>
+              <option value="5">Kelas 5</option>
+              <option value="6">Kelas 6</option>
             </select>
           </div>
           <div class="form-group">
@@ -470,12 +470,12 @@
           <div class="form-group">
             <label for="edit-order-class">Kelas</label>
             <select id="edit-order-class" class="form-control" required>
-              <option value="7">Kelas 7</option>
-              <option value="8">Kelas 8</option>
-              <option value="9">Kelas 9</option>
-              <option value="10">Kelas 10</option>
-              <option value="11">Kelas 11</option>
-              <option value="12">Kelas 12</option>
+              <option value="1">Kelas 1</option>
+              <option value="2">Kelas 2</option>
+              <option value="3">Kelas 3</option>
+              <option value="4">Kelas 4</option>
+              <option value="5">Kelas 5</option>
+              <option value="6">Kelas 6</option>
             </select>
           </div>
         </div>
